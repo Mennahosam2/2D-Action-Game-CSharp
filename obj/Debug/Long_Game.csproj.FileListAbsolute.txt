@@ -1,0 +1,9 @@
+G:\Visual Studio2022\Long_Game\bin\Debug\Long_Game.exe.config
+G:\Visual Studio2022\Long_Game\bin\Debug\Long_Game.exe
+G:\Visual Studio2022\Long_Game\bin\Debug\Long_Game.pdb
+G:\Visual Studio2022\Long_Game\obj\Debug\Long_Game.csproj.AssemblyReference.cache
+G:\Visual Studio2022\Long_Game\obj\Debug\Long_Game.Properties.Resources.resources
+G:\Visual Studio2022\Long_Game\obj\Debug\Long_Game.csproj.GenerateResource.cache
+G:\Visual Studio2022\Long_Game\obj\Debug\Long_Game.csproj.CoreCompileInputs.cache
+G:\Visual Studio2022\Long_Game\obj\Debug\Long_Game.exe
+G:\Visual Studio2022\Long_Game\obj\Debug\Long_Game.pdb
